@@ -6,7 +6,7 @@ const Header = () => {
   let progress = 50;
 
   return (
-    <div className="backdrop-blur-2xl bg-white/5 rounded-3xl border border-white/10 p-6">
+    <div className="max-w-3xl mx-auto backdrop-blur-2xl bg-white/5 rounded-3xl border border-white/10 p-6">
       <div className="flex items-center justify-between mb-4">
         {/* left-side-Header */}
         <div className="flex items-center gap-3">
